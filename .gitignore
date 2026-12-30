@@ -1,0 +1,17 @@
+# Generated data and numerical results
+Data/Processed/
+Results/
+Tables/
+Figures/
+# Separately sourced BMD input (do not redistribute without permission)
+Data/Raw/bmd_normal_wind_speed.pdf
+# Local Python and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
