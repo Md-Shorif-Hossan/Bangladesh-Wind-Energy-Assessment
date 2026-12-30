@@ -59,7 +59,7 @@ The repository includes the original 5 September 2026 reanalysis and geocoding d
 
 ## Code provenance and validation
 
-AI assistance was used during code development, as reported by a corresponding author; the original published AI declaration describes language editing. The specific tool/model versions used for original coding assistance were not recorded in the supplied archive. This release retains the original numerical procedures, adds input-integrity verification, and explicitly identifies the separately reconstructed Section 2.7 sensitivity calculation. Consult the verification notes for the computational testing performed. The authors should confirm the details of AI assistance and disclosure with the journal before public release.
+The Python code implements the mathematical and statistical methods described in the published article. Generative AI was used in developing the computational implementation. Details of numerical verification, reproducibility and associated limitations are provided in REPRODUCIBILITY.md.
 
 ## Citation and rights
 
