@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite the associated article."
+title: "Replication data and code for Wind energy potential at five sites in Bangladesh"
+type: software
+authors:
+  - family-names: Habib
+    given-names: "Md. Ahsan"
+  - family-names: Hossan
+    given-names: "Md. Shorif"
+  - family-names: Rahman
+    given-names: "Md Mashiur"
+  - family-names: Miah
+    given-names: "Md. Asadujjaman"
+preferred-citation:
+  type: article
+  title: "Wind energy potential at five sites in Bangladesh: Reanalysis comparison and effects of daily averaging"
+  authors:
+    - family-names: Habib
+      given-names: "Md. Ahsan"
+    - family-names: Hossan
+      given-names: "Md. Shorif"
+    - family-names: Rahman
+      given-names: "Md Mashiur"
+    - family-names: Miah
+      given-names: "Md. Asadujjaman"
+  journal: "Next Research"
+  year: 2027
+  volume: 16
+  notes: "Article number 102824."
+  doi: "10.1016/j.nexres.2026.102824"
