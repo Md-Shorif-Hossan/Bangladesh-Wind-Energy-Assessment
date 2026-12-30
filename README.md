@@ -46,7 +46,7 @@ The repository includes the original 5 September 2026 reanalysis and geocoding d
    python Code/Run_Wind_Energy_Analysis.py
    ```
 
-   The program verifies all 61 archived inputs before analysis and makes no network requests. The original files and manifest are not altered. It creates:
+   The program verifies all 61 archived input before analysis and makes no network requests. The original files and manifest are not altered. It creates:
 
    | Directory | Generated content |
    |---|---|
