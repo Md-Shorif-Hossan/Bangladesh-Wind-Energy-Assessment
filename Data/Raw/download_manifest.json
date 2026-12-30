@@ -1,0 +1,575 @@
+{
+  "files": {
+    "era5_openmeteo_Rajshahi.json": {
+      "kind": "ERA5 hourly (Open-Meteo)",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.3746&longitude=88.6004&start_date=2014-01-01&end_date=2023-12-31&hourly=wind_speed_10m,wind_speed_100m,temperature_2m,surface_pressure&wind_speed_unit=ms&timezone=Asia%2FDhaka&models=era5",
+      "retrieved": "2026-09-05",
+      "bytes": 3576796,
+      "sha256": "ba0e7357be35deb76bd3f23d68e7df52a506649691214aeb35afd17bb81eb538",
+      "site": "Rajshahi"
+    },
+    "era5_openmeteo_Rangamati.json": {
+      "kind": "ERA5 hourly (Open-Meteo)",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.662&longitude=92.1611&start_date=2014-01-01&end_date=2023-12-31&hourly=wind_speed_10m,wind_speed_100m,temperature_2m,surface_pressure&wind_speed_unit=ms&timezone=Asia%2FDhaka&models=era5",
+      "retrieved": "2026-09-05",
+      "bytes": 3579002,
+      "sha256": "0d1b881cb28f4b59e6e46902ea4caa2b0078d066b9e480072ed51a04317c9c58",
+      "site": "Rangamati"
+    },
+    "era5_openmeteo_Sirajganj.json": {
+      "kind": "ERA5 hourly (Open-Meteo)",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.4616&longitude=89.7053&start_date=2014-01-01&end_date=2023-12-31&hourly=wind_speed_10m,wind_speed_100m,temperature_2m,surface_pressure&wind_speed_unit=ms&timezone=Asia%2FDhaka&models=era5",
+      "retrieved": "2026-09-05",
+      "bytes": 3580576,
+      "sha256": "9fa2b539588768140cebfdd19be136e2a6699d96955d6c3d09572fd3687f52d2",
+      "site": "Sirajganj"
+    },
+    "era5_openmeteo_Sylhet.json": {
+      "kind": "ERA5 hourly (Open-Meteo)",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.9048&longitude=91.86&start_date=2014-01-01&end_date=2023-12-31&hourly=wind_speed_10m,wind_speed_100m,temperature_2m,surface_pressure&wind_speed_unit=ms&timezone=Asia%2FDhaka&models=era5",
+      "retrieved": "2026-09-05",
+      "bytes": 3585617,
+      "sha256": "16ca6a1b59302e100d676dc53e410259875cc1a546691460fb2d131b2c0c9419",
+      "site": "Sylhet"
+    },
+    "era5_openmeteo_Kuakata.json": {
+      "kind": "ERA5 hourly (Open-Meteo)",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.8182&longitude=90.1398&start_date=2014-01-01&end_date=2023-12-31&hourly=wind_speed_10m,wind_speed_100m,temperature_2m,surface_pressure&wind_speed_unit=ms&timezone=Asia%2FDhaka&models=era5",
+      "retrieved": "2026-09-05",
+      "bytes": 3591217,
+      "sha256": "9e8efed2a6996ebb32cfffdd5ac8dd167d54d9efdf8b42d43f409303bdbc7c2f",
+      "site": "Kuakata"
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2014.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20140101&end=20141231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652018,
+      "sha256": "6fb01b9d4c598245b750e5ecf97f94f9c72fb81623353ac3ec3a9385d264aed8",
+      "site": "Rajshahi",
+      "year": 2014
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2015.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20150101&end=20151231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652398,
+      "sha256": "3315089ba27614361b8ca1da745807a1ee2990eeb50ebc7c579bbcff8c26a81a",
+      "site": "Rajshahi",
+      "year": 2015
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2016.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20160101&end=20161231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653988,
+      "sha256": "ad50fbf6dedb16caaeb554831b49cf4231d4f8c4275e8c9f6cc59cb639584eb1",
+      "site": "Rajshahi",
+      "year": 2016
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2017.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20170101&end=20171231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652223,
+      "sha256": "36bf77f6a67fdbf422820859cab4d37e1bd91ff7442811dfa11d77fd82a21c61",
+      "site": "Rajshahi",
+      "year": 2017
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2018.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20180101&end=20181231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 651897,
+      "sha256": "24cd42dffd051d003a44db2427de93482a77b4d65eee3732cb97995d024f134f",
+      "site": "Rajshahi",
+      "year": 2018
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2019.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20190101&end=20191231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652074,
+      "sha256": "3ad16c82e7ece34f985baae32dfa7a4b60542d7968d5659e874e149aafef2d4c",
+      "site": "Rajshahi",
+      "year": 2019
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2020.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20200101&end=20201231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 654226,
+      "sha256": "db6e87aeb4c34eac542aa384426da88c2c449ec8293568fdb1a487a05889bd66",
+      "site": "Rajshahi",
+      "year": 2020
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2021.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20210101&end=20211231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652590,
+      "sha256": "96314cf933f77e780d4a15d72d5ec92f3d2d4a14174d19b1144c3382ff97e710",
+      "site": "Rajshahi",
+      "year": 2021
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2022.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20220101&end=20221231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652312,
+      "sha256": "316f43d9464b438bb7a104df57ea28d5dc7cfd70f0c845f938a7ecc67bd4e535",
+      "site": "Rajshahi",
+      "year": 2022
+    },
+    "nasa_power_merra2_hourly_Rajshahi_2023.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=88.6004&latitude=24.3746&start=20230101&end=20231231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652711,
+      "sha256": "7100aeada56cc99dca5e0391a8f3c91492979dfb17b6912556acaa5a72c59379",
+      "site": "Rajshahi",
+      "year": 2023
+    },
+    "nasa_power_merra2_hourly_Rangamati_2014.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20140101&end=20141231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652396,
+      "sha256": "b236ac3ff0be7c9db0f161ea8ed55d69db15384595cc3fc81e8eb564ca6db1a3",
+      "site": "Rangamati",
+      "year": 2014
+    },
+    "nasa_power_merra2_hourly_Rangamati_2015.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20150101&end=20151231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652824,
+      "sha256": "084898bf1c1b63c78f2edec4984eaca922a472f5e6ea9af95c2df4958c297356",
+      "site": "Rangamati",
+      "year": 2015
+    },
+    "nasa_power_merra2_hourly_Rangamati_2016.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20160101&end=20161231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 654316,
+      "sha256": "53ea6d8f83e9cc11c7a7dd7950da9c8a1b5f72e385fe32a916d39ef3be2ea637",
+      "site": "Rangamati",
+      "year": 2016
+    },
+    "nasa_power_merra2_hourly_Rangamati_2017.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20170101&end=20171231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652489,
+      "sha256": "5ab3e8c849d73cfb8b8b3c887752289621ab82e1858dcd32eca5a288a8d43421",
+      "site": "Rangamati",
+      "year": 2017
+    },
+    "nasa_power_merra2_hourly_Rangamati_2018.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20180101&end=20181231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652050,
+      "sha256": "b84efe9c59962dc2ae65989d77d622ad2f044d46f805accec4361362a815d3c4",
+      "site": "Rangamati",
+      "year": 2018
+    },
+    "nasa_power_merra2_hourly_Rangamati_2019.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20190101&end=20191231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652571,
+      "sha256": "e0ee316457cbfddeaafe1cde229dbdb0c2bbd55bf2f0265a395c25cbaa2abc48",
+      "site": "Rangamati",
+      "year": 2019
+    },
+    "nasa_power_merra2_hourly_Rangamati_2020.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20200101&end=20201231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 654543,
+      "sha256": "a28a2a44eab8bf45a9611154c2d65701cda906ad92da7c66949de608ecc02c42",
+      "site": "Rangamati",
+      "year": 2020
+    },
+    "nasa_power_merra2_hourly_Rangamati_2021.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20210101&end=20211231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652658,
+      "sha256": "d7e41860d2427c099e305bf20f2d0ae2acd1ea857e23532dd63c060b62c527e3",
+      "site": "Rangamati",
+      "year": 2021
+    },
+    "nasa_power_merra2_hourly_Rangamati_2022.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20220101&end=20221231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652549,
+      "sha256": "1356622deb59412bd138595e6a0af1f4791d5bee1e790d5717653466ddadfee6",
+      "site": "Rangamati",
+      "year": 2022
+    },
+    "nasa_power_merra2_hourly_Rangamati_2023.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=92.1611&latitude=22.662&start=20230101&end=20231231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652736,
+      "sha256": "0a306e216f1dac2364041903f3ec5cf5802cad84f69b1f2d2b7814a9fbfc3e5b",
+      "site": "Rangamati",
+      "year": 2023
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2014.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20140101&end=20141231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652392,
+      "sha256": "f2106fa330aa752593a3c61c806864fca66920b76cf7ceb87a6c877d46cde09e",
+      "site": "Sirajganj",
+      "year": 2014
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2015.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20150101&end=20151231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652819,
+      "sha256": "fdf8774662847957ec04f4e95763919eca2daf0dc6a53a0fea340a63d9a31d84",
+      "site": "Sirajganj",
+      "year": 2015
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2016.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20160101&end=20161231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 654396,
+      "sha256": "03d19ada5448ecd120cd89b343daaad23229533931b6fd46eccf4f5ed486fcc3",
+      "site": "Sirajganj",
+      "year": 2016
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2017.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20170101&end=20171231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652658,
+      "sha256": "f4fe2f0f88231118d68543f48eebf410a4b13d82f8eb6ad68768450e257d1960",
+      "site": "Sirajganj",
+      "year": 2017
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2018.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20180101&end=20181231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652120,
+      "sha256": "d0bc2c6692157804c4354052e499e3dbda09ac74ca71f092bd4ff6bbe2b7a296",
+      "site": "Sirajganj",
+      "year": 2018
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2019.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20190101&end=20191231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652618,
+      "sha256": "a320ac80c78236a1adfe58beef5fe0eebe09c2fedf328729136b295fccb6937a",
+      "site": "Sirajganj",
+      "year": 2019
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2020.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20200101&end=20201231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 654733,
+      "sha256": "53eca0ad31115991cd7ae61b0d7daf83cce86569889843aab586557bf013f570",
+      "site": "Sirajganj",
+      "year": 2020
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2021.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20210101&end=20211231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652782,
+      "sha256": "24bff388f9014f37a8f9861eedfb4f47b6f6a67858126289f5d909aba008899f",
+      "site": "Sirajganj",
+      "year": 2021
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2022.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20220101&end=20221231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652899,
+      "sha256": "8a227a0f6738cf0b61de8677a03ad3adf8a68d36201100dfb49dcc3ff1fed39a",
+      "site": "Sirajganj",
+      "year": 2022
+    },
+    "nasa_power_merra2_hourly_Sirajganj_2023.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=89.7053&latitude=24.4616&start=20230101&end=20231231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653130,
+      "sha256": "ba82d161277aa0f864f27d69428749d3b9473a5d073c13d13f9f81f080e7510d",
+      "site": "Sirajganj",
+      "year": 2023
+    },
+    "nasa_power_merra2_hourly_Sylhet_2014.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20140101&end=20141231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 648231,
+      "sha256": "6da8e97b86f4a0e0cdfd1f56810e3daa65542bdf8804a0351cd36a2f312b1fc2",
+      "site": "Sylhet",
+      "year": 2014
+    },
+    "nasa_power_merra2_hourly_Sylhet_2015.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20150101&end=20151231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 648668,
+      "sha256": "6f21e8c4f35590cddc45f8d7fc5e8a4fc50c3aed41473dfa320e65ec51f360f0",
+      "site": "Sylhet",
+      "year": 2015
+    },
+    "nasa_power_merra2_hourly_Sylhet_2016.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20160101&end=20161231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 649712,
+      "sha256": "d78c3ad9567cc9aeb79b6d6f21a4d2790363156856f4523ed8f25deb057a617b",
+      "site": "Sylhet",
+      "year": 2016
+    },
+    "nasa_power_merra2_hourly_Sylhet_2017.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20170101&end=20171231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 647912,
+      "sha256": "d2877b770dd9e213ada0a2bb681c62b8fb1081f418daf37c5e93c1a23cf90466",
+      "site": "Sylhet",
+      "year": 2017
+    },
+    "nasa_power_merra2_hourly_Sylhet_2018.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20180101&end=20181231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 648070,
+      "sha256": "995aa0175a96c9bcc14aafc717bb62e25531b1670d91d16f5c42e63fa432f632",
+      "site": "Sylhet",
+      "year": 2018
+    },
+    "nasa_power_merra2_hourly_Sylhet_2019.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20190101&end=20191231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 648555,
+      "sha256": "d6903c994e8e62bc63291873719edc07a43098b3aaded2c33cfe147d1816c25e",
+      "site": "Sylhet",
+      "year": 2019
+    },
+    "nasa_power_merra2_hourly_Sylhet_2020.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20200101&end=20201231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 650207,
+      "sha256": "8451c9cac27075f1e049a8eb88606aff535155c61872f6fa6bcc66b8630096d8",
+      "site": "Sylhet",
+      "year": 2020
+    },
+    "nasa_power_merra2_hourly_Sylhet_2021.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20210101&end=20211231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 648097,
+      "sha256": "031fc0c060b6f0261340f2d67c474adecc03055dbdfc58c765b348e3291ccc37",
+      "site": "Sylhet",
+      "year": 2021
+    },
+    "nasa_power_merra2_hourly_Sylhet_2022.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20220101&end=20221231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 647775,
+      "sha256": "ce3d7ac3e96e4d36877bf3aa35b21d3a806f5ee1dd636e5f75db74614552813c",
+      "site": "Sylhet",
+      "year": 2022
+    },
+    "nasa_power_merra2_hourly_Sylhet_2023.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=91.86&latitude=24.9048&start=20230101&end=20231231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 648699,
+      "sha256": "8e56a30b6e4e3db8fddd61ac358149f248f5fca6edaf2abb77e893905f5779e0",
+      "site": "Sylhet",
+      "year": 2023
+    },
+    "nasa_power_merra2_hourly_Kuakata_2014.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20140101&end=20141231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653103,
+      "sha256": "e27a98bce357600233624e62359519c2fdfe2b7b1d4a9c97e898f28dd630579e",
+      "site": "Kuakata",
+      "year": 2014
+    },
+    "nasa_power_merra2_hourly_Kuakata_2015.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20150101&end=20151231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653585,
+      "sha256": "21f8b8f8fbf5fa0801da218174109063fa48d1723bd72a2110fde3a49ffb9ce1",
+      "site": "Kuakata",
+      "year": 2015
+    },
+    "nasa_power_merra2_hourly_Kuakata_2016.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20160101&end=20161231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 655144,
+      "sha256": "be22e8c78bfddaaef2d9954b455726fff1bed085c17dd4445c512c75d6fa4bf6",
+      "site": "Kuakata",
+      "year": 2016
+    },
+    "nasa_power_merra2_hourly_Kuakata_2017.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20170101&end=20171231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653626,
+      "sha256": "e47e37c8aabd3a21ca6a6b1eb8aafd3fa516aa1c7f4a801cfa785872acb5dfe6",
+      "site": "Kuakata",
+      "year": 2017
+    },
+    "nasa_power_merra2_hourly_Kuakata_2018.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20180101&end=20181231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 652965,
+      "sha256": "d39ab0c16d43a9ac5bdb56d45d0314150c471e474b82f48606015349589a84f2",
+      "site": "Kuakata",
+      "year": 2018
+    },
+    "nasa_power_merra2_hourly_Kuakata_2019.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20190101&end=20191231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653508,
+      "sha256": "5a6c2b6bb62a7cee9cab1c0c3717545f087df72fc73d261a4563c2f89b3db28d",
+      "site": "Kuakata",
+      "year": 2019
+    },
+    "nasa_power_merra2_hourly_Kuakata_2020.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20200101&end=20201231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 655439,
+      "sha256": "92db4f3b7acc521470152054d7846c2881448b58dea1884c2b64d17f50dc23bd",
+      "site": "Kuakata",
+      "year": 2020
+    },
+    "nasa_power_merra2_hourly_Kuakata_2021.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20210101&end=20211231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653727,
+      "sha256": "d1669949f877f969bc612d97c8a6d8aaf0802898f0132720884343ba203c0906",
+      "site": "Kuakata",
+      "year": 2021
+    },
+    "nasa_power_merra2_hourly_Kuakata_2022.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20220101&end=20221231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653649,
+      "sha256": "a4267789756ea84c0cfd99d45b44ab05a59b74b137307aec42205cc29a957280",
+      "site": "Kuakata",
+      "year": 2022
+    },
+    "nasa_power_merra2_hourly_Kuakata_2023.json": {
+      "kind": "MERRA-2 hourly (NASA POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=WS10M,WS50M,T2M,PS&community=RE&longitude=90.1398&latitude=21.8182&start=20230101&end=20231231&format=JSON&time-standard=LST",
+      "retrieved": "2026-09-05",
+      "bytes": 653825,
+      "sha256": "92f2fba1364926f27b1df41b4087304299cbef5bdbca5fdf8990d100c49a9dc9",
+      "site": "Kuakata",
+      "year": 2023
+    },
+    "bmd_normal_wind_speed.pdf": {
+      "kind": "BMD normal wind speed table (PDF)",
+      "url": "https://live6.bmd.gov.bd/file/2016/08/17/pdf/6206.pdf",
+      "retrieved": "2026-09-05",
+      "bytes": 72905,
+      "sha256": "f1861b8c1a222eeb251e289a86e638df8b6a7ba4d813dd2dedd8fb13a75e1489"
+    },
+    "openmeteo_geocoding_Rajshahi.json": {
+      "kind": "geocoding check",
+      "url": "https://geocoding-api.open-meteo.com/v1/search?name=Rajshahi&count=5&language=en&format=json&countryCode=BD",
+      "retrieved": "2026-09-05",
+      "bytes": 448,
+      "sha256": "5b8ef27a9abfca907691da4d6bf68f40c1c2a2384d9418689787f89ebac5f87d",
+      "site": "Rajshahi"
+    },
+    "openmeteo_geocoding_Rangamati.json": {
+      "kind": "geocoding check",
+      "url": "https://geocoding-api.open-meteo.com/v1/search?name=Rangamati&count=5&language=en&format=json&countryCode=BD",
+      "retrieved": "2026-09-05",
+      "bytes": 2009,
+      "sha256": "32b3e9c89d5a29ec4fe25053970bc2392a8ea86f5a39de0a62eda96920a71273",
+      "site": "Rangamati"
+    },
+    "openmeteo_geocoding_Sirajganj.json": {
+      "kind": "geocoding check",
+      "url": "https://geocoding-api.open-meteo.com/v1/search?name=Sirajganj&count=5&language=en&format=json&countryCode=BD",
+      "retrieved": "2026-09-05",
+      "bytes": 462,
+      "sha256": "cea6c4ea7ecaed0513668a2c18a851756fabddad910ccf4aa60267cbf01e4afc",
+      "site": "Sirajganj"
+    },
+    "openmeteo_geocoding_Sylhet.json": {
+      "kind": "geocoding check",
+      "url": "https://geocoding-api.open-meteo.com/v1/search?name=Sylhet&count=5&language=en&format=json&countryCode=BD",
+      "retrieved": "2026-09-05",
+      "bytes": 472,
+      "sha256": "d0f68146dd5a4439ffda1c77a44bbe17853195f4c00b287866f93923f3a98bc9",
+      "site": "Sylhet"
+    },
+    "openmeteo_geocoding_Kuakata.json": {
+      "kind": "geocoding check",
+      "url": "https://geocoding-api.open-meteo.com/v1/search?name=Kuakata&count=5&language=en&format=json&countryCode=BD",
+      "retrieved": "2026-09-05",
+      "bytes": 434,
+      "sha256": "cfff5e89b24bef3714b6995411bdc2d78e5c797da9b6a6295d8bcb138996673d",
+      "site": "Kuakata"
+    }
+  },
+  "sources": {
+    "era5": {
+      "name": "ERA5 hourly data on single levels from 1940 to present",
+      "producer": "ECMWF / Copernicus Climate Change Service (C3S)",
+      "doi": "10.24381/cds.adbb2d47",
+      "landing": "https://doi.org/10.24381/cds.adbb2d47",
+      "access": "Open-Meteo Historical Weather API (models=era5)",
+      "api": "https://archive-api.open-meteo.com/v1/archive",
+      "docs": "https://open-meteo.com/en/docs/historical-weather-api",
+      "licence": "Copernicus licence; Open-Meteo CC-BY 4.0"
+    },
+    "merra2": {
+      "name": "MERRA-2 hourly single-level diagnostics via NASA POWER",
+      "producer": "NASA Global Modeling and Assimilation Office; NASA Langley Research Center POWER project",
+      "landing": "https://power.larc.nasa.gov/",
+      "api": "https://power.larc.nasa.gov/api/temporal/hourly/point",
+      "docs": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/",
+      "licence": "NASA data: public domain, acknowledgement requested"
+    },
+    "bmd": {
+      "name": "Normal Wind Speed (m/s) of the BMD station network",
+      "producer": "Bangladesh Meteorological Department",
+      "landing": "https://live6.bmd.gov.bd/p/Normal-Wind-Speed",
+      "file": "https://live6.bmd.gov.bd/file/2016/08/17/pdf/6206.pdf",
+      "licence": "Public government publication"
+    },
+    "geocoding": {
+      "name": "Open-Meteo geocoding API (coordinate check of the site names)",
+      "api": "https://geocoding-api.open-meteo.com/v1/search"
+    }
+  },
+  "period": "2014-01-01 to 2023-12-31",
+  "time_zone": "Asia/Dhaka",
+  "updated": "2026-09-24"
+}
